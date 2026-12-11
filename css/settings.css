@@ -1,0 +1,41 @@
+:root {
+    --color-glass: rgba(255,255,255,.05);
+    --color-lead: #b0b0b0;
+    --color-code-text: #d0d0d0;
+    --color-soft: #cccccc;
+    --color-deep: #111;
+    --color-code: #050505;
+    --color-aside: #0a0a0a;
+    --color-card: #141414;
+    --color-surface: #1f1f1f;
+    --color-bg-main: #1a1a1a;
+    --color-bg-darker: #0d0d0d;
+    --color-accent: #c41e1e;
+    --color-accent-hover: #ff4444;
+    --color-text: #e0e0e0;
+    --color-text-muted: #a0a0a0;
+    --font-heading: 'Fruktur', 'Times New Roman', serif;
+    --font-body: 'Times New Roman', Times, serif;
+}
+
+@property --angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+.light-theme {
+    --color-bg-main: #f4ede2;
+    --color-bg-darker: #fffaf3;
+    --color-text: #241c1c;
+    --color-text-muted: #5c5050;
+    --color-glass: rgba(120,20,20,.07);
+    --color-surface: #fffaf3;
+    --color-card: #fffdf8;
+    --color-aside: #eee4d6;
+    --color-code: #e9e0d3;
+    --color-deep: #fffaf3;
+    --color-soft: #3d3434;
+    --color-code-text: #2b2424;
+    --color-lead: #4d4545;
+}
